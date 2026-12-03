@@ -1,49 +1,10 @@
-# SearXNG Add-on
+# SearXNG
 
-Run SearXNG as a Home Assistant add-on.
+Private SearXNG metasearch engine for OpenClaw.
 
-## Configuration
+Runs the official SearXNG image as a Home Assistant **app** (formerly known as an add-on), listening on container port `8080/tcp`, published on host port `8888` by default. JSON output is enabled so tools such as OpenClaw can read the results.
 
-```yaml
-secret_key: ""
-```
+- Open **Open Web UI** on the app page, or browse `http://homeassistant.local:8888`.
+- Set `secret_key` on the **Configuration** tab — see the **Documentation** tab for details.
 
-If `secret_key` is empty, the add-on generates a temporary key at startup.
-
-For stable sessions, configure a persistent secret key.
-
-You can generate one with:
-
-```bash
-openssl rand -hex 32
-```
-
-## SearXNG settings
-
-The add-on automatically creates a `settings.yml` with:
-
-```yaml
-use_default_settings: true
-
-search:
-  formats:
-    - html
-    - json
-
-server:
-  bind_address: "0.0.0.0"
-  port: 8080
-  limiter: false
-  image_proxy: true
-```
-
-JSON output is enabled for OpenClaw compatibility.
-
-## OpenClaw
-
-Use this base URL:
-
-```yaml
-searxng:
-  baseUrl: http://homeassistant.local:8888
-```
+Requirements: Home Assistant OS (or a Supervised install).
