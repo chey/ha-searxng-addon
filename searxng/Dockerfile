@@ -1,7 +1,7 @@
 ARG BUILD_VERSION
 ARG BUILD_ARCH
 
-FROM docker.io/searxng/searxng:2026.5.2-cd75013c9
+FROM docker.io/searxng/searxng:2026.12.1-21ec6283b
 
 LABEL   io.hass.name="SearXNG"   io.hass.description="Private SearXNG metasearch engine for OpenClaw"   io.hass.version="${BUILD_VERSION}"   io.hass.type="addon"   io.hass.arch="${BUILD_ARCH}"
 

@@ -16,7 +16,7 @@ This add-on installs [SearXNG](https://github.com/searxng/searxng), a metasearch
 4. Add this repository:
 
    ```text
-   https://github.com/diegaccio/ha-searxng-addon
+   https://github.com/chey/ha-searxng-addon
    ```
 
 5. Install the SearXNG add-on.
